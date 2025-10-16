@@ -8,7 +8,7 @@ function App() {
 
   return (
     <>
-      hello
+      <h1 className='text-red-200 bg-blue-200'>hel;lo</h1>
     </>
   )
 }
