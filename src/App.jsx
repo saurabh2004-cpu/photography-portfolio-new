@@ -5,6 +5,9 @@ import './App.css'
 import Services from './components/Services'
 import MyGearsSection from './components/MyGearsSection'
 import ContactSection from './components/ContactSection'
+import Header from './components/Header'
+import Featured from './components/Featured'
+import MyGear from './components/MyGear'
 
 
 function App() {
@@ -12,6 +15,9 @@ function App() {
 
   return (
     <>
+      <Header />
+      <Featured />
+      <MyGear />
       <Services />
       <MyGearsSection />
       <ContactSection />

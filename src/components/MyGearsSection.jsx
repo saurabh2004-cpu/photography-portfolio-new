@@ -23,7 +23,7 @@ export default function AboutMeSection() {
     const bgImage = '/vlogger-img-07.jpg';
 
     return (
-        <div className="min-h-[150vh] bg-white"
+        <div className="min-h-[150vh] bg-white z-20"
             style={{
                 backgroundImage: `url(${bgImage})`,
             }}
